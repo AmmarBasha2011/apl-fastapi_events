@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_events",
+  "package": "fastapi-events",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_events — مكتبة fastapi_events للغة APL للغة APL",
+  "description": "مكتبة fastapi_events للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_events.",
+  "entry": "fastapi_events_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-events"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_events"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_events"
+}
